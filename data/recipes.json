@@ -132,6 +132,10 @@
         "image": "skeleton_skull.png"
     },
     {
+        "caption": "Voit tehdä viidestä langasta yhden seittipalikan.",
+        "image": "cobweb.png"
+    },
+    {
         "caption": "Meemi.",
         "image": "troll.png"
     }
